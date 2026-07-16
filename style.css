@@ -1,0 +1,121 @@
+bodey {
+  margin: 0;
+  padding: 0;
+
+}
+
+
+#container {
+    margin: 0;
+    padding: 0;
+ height: 100vh;
+ width: 100vw;
+  background: linear-gradient(90deg, #7F00FF, #E100FF);
+  position: fixed;
+}
+
+
+#myForm{
+    height:inherit;
+    width: 500px;
+    background:linear-gradient(0deg,#b21f1f,#fdbb2d);
+    margin-top: 5px;
+    margin-left: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 20px;
+    bordeer: 2px solid #000;
+    box-shadow: 15px 15px 20px rgba(0, 0, 0, 0.5);
+}
+#fieldset {
+    border: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+
+     legend{
+        font-size: 40px;
+        color: rgb(83, 20, 79);
+    }
+
+   
+
+}
+
+
+#fieldset label {
+    color: white;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+
+#fieldset input[type="text"],
+#fieldset input[type="email"],
+#fieldset input[type="password"],
+#fieldset select,
+#fieldset textarea {
+    width: 350px;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+
+#fieldset input[type="text"]:focus,
+#fieldset input[type="email"]:focus,
+#fieldset input[type="password"]:focus,
+#fieldset select:focus,
+#fieldset textarea:focus {
+    border: 2px solid #7F00FF;
+    box-shadow: 0 0 8px rgba(127, 0, 255, 0.5);
+}
+
+
+#fieldset textarea {
+    resize: none;
+    height: 100px;
+}
+
+
+#fieldset input[type="checkbox"],
+#fieldset input[type="radio"] {
+    margin: 0 5px 0 15px;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+
+#fieldset button {
+    width: 180px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #7F00FF;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#fieldset button:hover {
+    background: #5f00c9;
+}
+
+   #email{
+    margin-left: 25px !important;
+   }
+
+   #firstname{
+    margin-left: 30px !important;
+
+   }
